@@ -1,0 +1,1 @@
+import{p as e}from"./index-Dxc2cKf0.js";import{t}from"./legal-page-BU17zmlo.js";var n=e(),r=()=>(0,n.jsx)(t,{privacy:!0});export{r as component};
